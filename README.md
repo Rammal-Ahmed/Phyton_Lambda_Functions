@@ -66,79 +66,34 @@ python main.py
 
 To understand the fundamentals of lambda functions and explore how simple operations can be expressed using concise, single-expression functions in Python.
 
-## Project Status
+## About me
 
-Completed
+# **Rammal Ahmed**
+
+**AI & Data Science Enthusiast** | **Microsoft Dynamics 365 CRM Developer** | **Power Platform** | **UI/UX Designer** | **Graphic Designer & Illustrator**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rammal-ahmed-58184b325)
+[![GitHub](https://img.shields.io/badge/GitHub-Rammal--Ahmed-181717?style=flat&logo=github)](https://github.com/Rammal-Ahmed)
+
+<div align="center">
+
+If you found this useful, consider giving it a star ⭐
+
+**I truly value your feedback and welcome any suggestions for improvement**
+
+**Always open to fresh perspectives, constructive feedback, and new ideas**
+
+
+## License
+
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details
 
 ---
 
-**Consistent practice, one concept at a time.**
+*Developed as part of my Python programming practice*
 
-More Python practice projects and programming exercises will be added to this portfolio.
+---
 
+**Project Status:** Completed
 
-
-
-
-
-
-
-
-
-
-# Python Lambda Functions
-
-A small practice project where I wrote three simple lambda functions in Python. It's part of my ongoing work in Python and data analytics, and a good way to get comfortable with short, one-line functions
-
-## What it does
-
-| Function | Task | Example |
-|----------|------|---------|
-| `multiply_by_ten` | Multiplies a number by 10 | `5.5` → `55.0` |
-| `subtract_seven` | Subtracts 7 from a number | `9` → `2` |
-| `km_to_meters` | Converts kilometers into meters | `5` → `5000` |
-
-## Code
-
-```python
-multiply_by_ten = lambda n: n * 10
-subtract_seven = lambda n: n - 7
-km_to_meters = lambda km: km * 1000
-
-print("Multiplication:", multiply_by_ten(5.5))
-print("Subtraction:", subtract_seven(9))
-print("Conversion:", km_to_meters(5), "meters")
-```
-
-## Output
-
-```
-Multiplication: 55.0
-Subtraction: 2
-Conversion: 5000 meters
-```
-
-## How to run
-
-1. Clone the repository
-   ```
-   git clone https://github.com/Rammal-Ahmed/python-lambda-functions.git
-   ```
-2. Open the folder and run
-   ```
-   python lambda_functions.py
-   ```
-
-Requires Python 3.x. No extra libraries needed.
-
-## What I practiced
-
-- Writing lambda functions
-- Passing different values and getting results back
-- Keeping names clear and readable
-
-## Author
-
-**Rammal Ahmed**
-Dynamics 365 Developer | UI/UX Designer | Graphic Illustrator
-Learning AI data science and Python analytics
+</div>
